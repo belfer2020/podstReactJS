@@ -13,7 +13,8 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Navigate to="/range/all" replace />} />
             <Route path="/range/:rangeId" element={<TaskList />} />
-            <Route path="/task/:taskId" element={<TaskView />} />
+            <Route path="/task/:taskId" element={<TaskView task={task} onToggle={handleToggle} onDelete={handleDelete} onEdit={handleEdit} />
+} />
             <Route path="*" element={<div>404</div>} />
           </Routes>
         </Layout>
